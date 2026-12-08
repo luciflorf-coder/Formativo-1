@@ -4,8 +4,8 @@ import { PORT } from './config/config.js';
 
 import { sequelize } from './models/index.js';
 
-import gremioRoutes from './routes/gremio.routes.js';
-import aventureroRoutes from './routes/aventurero.routes.js';
+import gremioRoutes from './router/gremio.routes.js';
+import aventureroRoutes from './router/aventurero.routes.js';
 
 const _PORT = PORT || 3000;
 const app = express();
